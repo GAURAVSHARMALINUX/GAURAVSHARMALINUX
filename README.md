@@ -20,7 +20,3 @@ Azure, DevOps, Linux, Ansible, Shell Scripting, Kubernetes, Docker, FastAPI, Pyt
 - LiME - Kernel module to read RAM data in Linux
 - ansible-tower - Notes and configs for learning Ansible Tower
 - ansible-practise-role - Community-driven Ansible roles repository
-
-### GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=GAURAVSHARMALINUX&show_icons=true&theme=radical)
